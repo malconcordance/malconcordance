@@ -1,14 +1,14 @@
 **Frontend & Backend Developer | Full-Stack Engineer** 
 
-I design and build scalable, high performance web applications with a strong focus on privacy, maintainability, and user experience.
+I design and build scalable, high performance web applications with a focus on privacy, maintainability.
 
 **Tech Stack & Expertise**
 
 * **Frontend:** JavaScript (ES6+), TypeScript, React, Next.js, HTML5, CSS3, Tailwind
 * **Backend:** Node.js, Python, Go
-* **APIs & Systems:** RESTful APIs, authentication systems, scalable backend services
-* **Cloud & DevOps:** Docker, Linux, CI/CD pipelines, cloud deployments, server management
-* **Practices:** Clean code, performance optimization, security-focused development
+* **APIs & Systems:** RESTful APIs, auth systems, backend services
+* **Cloud & DevOps:** Arch Linux, CI/CD pipelines, cloud deployments, server management
+* **Practices:** Clean code, performance optimization, privacy focused development
 
 🌐 **@extort.you**
 
